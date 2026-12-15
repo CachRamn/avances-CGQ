@@ -787,7 +787,7 @@ textarea:focus {
 }
 
 /* =====================
-   BOTÓN FLOTANTE WHATSAPP
+   BOTÓN FLOTANTE DE LLAMADA CON LOGO DE WHATSAPP
    ===================== */
 @keyframes waPulse {
   0%   { box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4), 0 0 0 0   rgba(37, 211, 102, 0.45); }
@@ -815,6 +815,24 @@ textarea:focus {
 
 .whatsapp-float:hover {
   box-shadow: 0 8px 24px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-float-label {
+  position: absolute;
+  right: calc(100% + 0.65rem);
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-card);
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
 }
 
 @media (hover: hover) and (pointer: fine) {
